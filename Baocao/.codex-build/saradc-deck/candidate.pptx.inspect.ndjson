@@ -1,0 +1,90 @@
+{"kind":"deck","id":"pr/zx4af1","name":"Deck"}
+{"kind":"layout","layoutId":"e8fcf647-2b98-4604-ae91-d012669089fa","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"6a09d30a-611e-4ec7-9b7d-a0fd18f067e5","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/o8w32l","slide":1,"title":"SAR ADC PROJECT  /  SPECIFICATION BASELINE","textShapes":8}
+{"kind":"textbox","id":"sh/v29wfexk","slide":1,"name":"cover-kicker","text":"SAR ADC PROJECT  /  SPECIFICATION BASELINE","textPreview":"SAR ADC PROJECT  /  SPECIFICATION BASELINE","textChars":42,"textLines":1,"bbox":[82,42,650,28]}
+{"kind":"shape","id":"sh/g3ix8jy5","slide":1,"name":"cover-rule","bbox":[82,70,300,0]}
+{"kind":"shape","id":"sh/h4ryhofq","slide":1,"name":"cover-accent","bbox":[66,64,6,535]}
+{"kind":"textbox","id":"sh/i50fatgb","slide":1,"name":"cover-title","text":"SAR ADC DESIGN","textPreview":"SAR ADC DESIGN","textChars":14,"textLines":1,"bbox":[82,155,650,74]}
+{"kind":"textbox","id":"sh/369gjexw","slide":1,"name":"cover-subtitle","text":"for EEG signal acquisition","textPreview":"for EEG signal acquisition","textChars":26,"textLines":1,"bbox":[82,230,650,52]}
+{"kind":"textbox","id":"sh/47ixcjyh","slide":1,"name":"cover-process","text":"100 nm CMOS  ·  12-bit SAR ADC","textPreview":"100 nm CMOS  ·  12-bit SAR ADC","textChars":30,"textLines":1,"bbox":[82,332,520,35]}
+{"kind":"shape","id":"sh/5srylofm","slide":1,"name":"cover-red-line","bbox":[82,436,132,0]}
+{"kind":"textbox","id":"sh/y9wfypg7","slide":1,"name":"cover-author","text":"Nguyễn Ngọc Duy\n106220251\n22KTMT2","textPreview":"Nguyễn Ngọc Duy | 106220251 | 22KTMT2","textChars":33,"textLines":3,"bbox":[82,472,300,100]}
+{"kind":"shape","id":"sh/vy9g729k","slide":1,"name":"cover-footer-rule","bbox":[82,663,810,0]}
+{"kind":"textbox","id":"sh/ud0zexsz","slide":1,"name":"cover-footer-left","text":"21 September 2026","textPreview":"21 September 2026","textChars":17,"textLines":1,"bbox":[82,677,190,23]}
+{"kind":"textbox","id":"sh/h0ry9sra","slide":1,"name":"cover-footer-center","text":"LAT Semiconductor Co., Ltd  |  Confidential","textPreview":"LAT Semiconductor Co., Ltd  |  Confidential","textChars":43,"textLines":1,"bbox":[338,677,360,23]}
+{"kind":"textbox","id":"sh/wzihg7a5","slide":1,"name":"cover-page","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[890,677,36,23]}
+{"kind":"image","id":"im/6d4bax4f","slide":1,"name":"","alt":"LAT Semiconductor logo","bbox":[742,190,150,150]}
+{"kind":"notes","id":"nt/o8w32l","slide":1,"text":"Theme and logo adapted from Fundamental_LDO.pdf. No timeline slides included."}
+{"kind":"slide","id":"sl/g2304b","slide":2,"title":"SAR ADC PROJECT  /  SPECIFICATIONS","textShapes":6}
+{"kind":"textbox","id":"sh/e1gnepo3","slide":2,"name":"2-kicker","text":"SAR ADC PROJECT  /  SPECIFICATIONS","textPreview":"SAR ADC PROJECT  /  SPECIFICATIONS","textChars":34,"textLines":1,"bbox":[78,25,600,26]}
+{"kind":"shape","id":"sh/147m947u","slide":2,"name":"2-top-rule","bbox":[66,58,828,0]}
+{"kind":"shape","id":"sh/03y5gz69","slide":2,"name":"2-title-accent","bbox":[66,80,6,62]}
+{"kind":"textbox","id":"sh/rep43apc","slide":2,"name":"2-title","text":"SAR ADC Key Specifications","textPreview":"SAR ADC Key Specifications","textChars":26,"textLines":1,"bbox":[82,78,790,72]}
+{"kind":"shape","id":"sh/qdwna5o7","slide":2,"name":"2-footer-rule","bbox":[66,663,828,0]}
+{"kind":"textbox","id":"sh/dg7m5k7i","slide":2,"name":"2-footer","text":"100 nm CMOS  |  EEG acquisition","textPreview":"100 nm CMOS  |  EEG acquisition","textChars":31,"textLines":1,"bbox":[66,677,700,23]}
+{"kind":"textbox","id":"sh/cfy5cf6x","slide":2,"name":"2-page","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[890,677,36,23]}
+{"kind":"textbox","id":"sh/sbe9kf6d","slide":2,"name":"spec-footnote","text":"FOMW = P / (fs × 2^ENOB)  |  100 µW, 800 kS/s, 10.5 ENOB → 86.3 fJ/conv-step","textPreview":"FOMW = P / (fs × 2^ENOB)  |  100 µW, 800 kS/s, 10.5 ENOB → 86.3 fJ/conv-step","textChars":76,"textLines":1,"bbox":[82,584,760,28]}
+{"kind":"textbox","id":"sh/dcnqtk7y","slide":2,"name":"spec-note","text":"fin = 550 Hz is the SNDR test tone","textPreview":"fin = 550 Hz is the SNDR test tone","textChars":34,"textLines":1,"bbox":[82,612,450,24]}
+{"kind":"table","id":"tb/3ipg7up0","slide":2,"name":"","rows":6,"cols":4,"preview":"PARAMETER | TARGET | PARAMETER | TARGET","bbox":[80,170,800,382]}
+{"kind":"image","id":"im/qpgzuls3","slide":2,"name":"","alt":"LAT Semiconductor logo","bbox":[870,681,28,28]}
+{"kind":"notes","id":"nt/g2304b","slide":2,"text":"Specifications supplied by the user. FOM uses the conventional Walden form P/(fs×2^ENOB); fin=550 Hz is the test tone for the SNDR measurement."}
+{"kind":"slide","id":"sl/53i822","slide":3,"title":"SAR ADC PROJECT  /  ARCHITECTURE","textShapes":17}
+{"kind":"textbox","id":"sh/54za1kj2","slide":3,"name":"3-kicker","text":"SAR ADC PROJECT  /  ARCHITECTURE","textPreview":"SAR ADC PROJECT  /  ARCHITECTURE","textChars":32,"textLines":1,"bbox":[78,25,600,26]}
+{"kind":"shape","id":"sh/i18rq5kb","slide":3,"name":"3-top-rule","bbox":[66,58,828,0]}
+{"kind":"shape","id":"sh/j2hsza1w","slide":3,"name":"3-title-accent","bbox":[66,80,6,62]}
+{"kind":"textbox","id":"sh/s7a9wzit","slide":3,"name":"3-title","text":"SAR ADC Structure","textPreview":"SAR ADC Structure","textChars":17,"textLines":1,"bbox":[82,78,790,72]}
+{"kind":"shape","id":"sh/t8ja54jy","slide":3,"name":"3-footer-rule","bbox":[66,663,828,0]}
+{"kind":"textbox","id":"sh/658rupkn","slide":3,"name":"3-footer","text":"100 nm CMOS  |  EEG acquisition","textPreview":"100 nm CMOS  |  EEG acquisition","textChars":31,"textLines":1,"bbox":[66,677,700,23]}
+{"kind":"textbox","id":"sh/76hs3u18","slide":3,"name":"3-page","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[890,677,36,23]}
+{"kind":"shape","id":"sh/hwja94ja","slide":3,"name":"arch-image-frame","bbox":[78,170,574,350]}
+{"kind":"textbox","id":"sh/krihknyd","slide":3,"name":"arch-num-01","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[680,178,50,26]}
+{"kind":"textbox","id":"sh/jq90bixs","slide":3,"name":"arch-head-01","text":"Sample & Hold","textPreview":"Sample & Hold","textChars":13,"textLines":1,"bbox":[738,176,185,28]}
+{"kind":"textbox","id":"sh/yp0zidg7","slide":3,"name":"arch-body-01","text":"Acquires VIN for one conversion.","textPreview":"Acquires VIN for one conversion.","textChars":32,"textLines":1,"bbox":[738,211,185,44]}
+{"kind":"shape","id":"sh/twrihsfu","slide":3,"name":"arch-sep-01","bbox":[680,264,244,0]}
+{"kind":"textbox","id":"sh/8vihony9","slide":3,"name":"arch-num-02","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[680,283,50,26]}
+{"kind":"textbox","id":"sh/7u90fixo","slide":3,"name":"arch-head-02","text":"Capacitive DAC","textPreview":"Capacitive DAC","textChars":14,"textLines":1,"bbox":[738,281,185,28]}
+{"kind":"textbox","id":"sh/6t0zmdg3","slide":3,"name":"arch-body-02","text":"Generates trial voltage by charge redistribution.","textPreview":"Generates trial voltage by charge redistribution.","textChars":49,"textLines":1,"bbox":[738,316,185,44]}
+{"kind":"shape","id":"sh/907y5ofq","slide":3,"name":"arch-sep-02","bbox":[680,369,244,0]}
+{"kind":"textbox","id":"sh/ozyhc3y5","slide":3,"name":"arch-num-03","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[680,388,50,26]}
+{"kind":"textbox","id":"sh/032hs361","slide":3,"name":"arch-head-03","text":"Comparator","textPreview":"Comparator","textChars":10,"textLines":1,"bbox":[738,386,185,28]}
+{"kind":"textbox","id":"sh/14bil8n6","slide":3,"name":"arch-body-03","text":"Resolves the one-bit decision.","textPreview":"Resolves the one-bit decision.","textChars":30,"textLines":1,"bbox":[738,421,185,44]}
+{"kind":"shape","id":"sh/e10zqtov","slide":3,"name":"arch-sep-03","bbox":[680,474,244,0]}
+{"kind":"textbox","id":"sh/f290jy5g","slide":3,"name":"arch-num-04","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[680,493,50,26]}
+{"kind":"textbox","id":"sh/o72hw36x","slide":3,"name":"arch-head-04","text":"SAR Logic","textPreview":"SAR Logic","textChars":9,"textLines":1,"bbox":[738,491,185,28]}
+{"kind":"textbox","id":"sh/p8bip8ni","slide":3,"name":"arch-body-04","text":"Runs the MSB-to-LSB search.","textPreview":"Runs the MSB-to-LSB search.","textChars":27,"textLines":1,"bbox":[738,526,185,44]}
+{"kind":"shape","id":"sh/25kzudor","slide":3,"name":"arch-note-accent","bbox":[680,595,5,42]}
+{"kind":"textbox","id":"sh/n6t0ny5c","slide":3,"name":"arch-note","text":"12-bit target\nCapacitive SAR loop","textPreview":"12-bit target | Capacitive SAR loop","textChars":33,"textLines":2,"bbox":[696,592,220,50]}
+{"kind":"image","id":"im/pkfi1cny","slide":3,"name":"","alt":"LAT Semiconductor logo","bbox":[870,681,28,28]}
+{"kind":"image","id":"im/qls3uh03","slide":3,"name":"","alt":"SAR ADC sample and hold, capacitive DAC, comparator and SAR logic structure","bbox":[94,194,540,300]}
+{"kind":"notes","id":"nt/53i822","slide":3,"text":"Structure image: sar_adc_mit_fig_3_1.png, supplied in the workspace. The visual is illustrative; project resolution is 12-bit."}
+{"kind":"slide","id":"sl/44pbeu","slide":4,"title":"SAR ADC PROJECT  /  DESIGN BASIS","textShapes":20}
+{"kind":"textbox","id":"sh/ahonu94b","slide":4,"name":"4-kicker","text":"SAR ADC PROJECT  /  DESIGN BASIS","textPreview":"SAR ADC PROJECT  /  DESIGN BASIS","textChars":32,"textLines":1,"bbox":[78,25,600,26]}
+{"kind":"shape","id":"sh/x4f65432","slide":4,"name":"4-top-rule","bbox":[66,58,828,0]}
+{"kind":"shape","id":"sh/w365wzmh","slide":4,"name":"4-title-accent","bbox":[66,80,6,62]}
+{"kind":"textbox","id":"sh/nedozul0","slide":4,"name":"4-title","text":"EEG Bandwidth Sets the Sampling Target","textPreview":"EEG Bandwidth Sets the Sampling Target","textChars":38,"textLines":1,"bbox":[82,78,790,72]}
+{"kind":"shape","id":"sh/md4nqp4f","slide":4,"name":"4-footer-rule","bbox":[66,663,828,0]}
+{"kind":"textbox","id":"sh/9gf6143q","slide":4,"name":"4-footer","text":"100 nm CMOS  |  EEG acquisition","textPreview":"100 nm CMOS  |  EEG acquisition","textChars":31,"textLines":1,"bbox":[66,677,700,23]}
+{"kind":"textbox","id":"sh/8f65szm5","slide":4,"name":"4-page","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[890,677,36,23]}
+{"kind":"textbox","id":"sh/y94nmp43","slide":4,"name":"basis-big","text":"BWEEG ≈ 1 kHz","textPreview":"BWEEG ≈ 1 kHz","textChars":13,"textLines":1,"bbox":[82,166,360,50]}
+{"kind":"textbox","id":"sh/czeh0v61","slide":4,"name":"basis-sub","text":"Low-frequency biopotential signal","textPreview":"Low-frequency biopotential signal","textChars":33,"textLines":1,"bbox":[82,216,360,30]}
+{"kind":"shape","id":"sh/d07it07m","slide":4,"name":"band-axis","bbox":[110,318,520,0]}
+{"kind":"shape","id":"sh/qxwzylov","slide":4,"name":"band-eeG","bbox":[110,302,155,32]}
+{"kind":"textbox","id":"sh/ry50rqpg","slide":4,"name":"band-label","text":"0.1 Hz – 1 kHz","textPreview":"0.1 Hz – 1 kHz","textChars":14,"textLines":1,"bbox":[124,305,130,24]}
+{"kind":"textbox","id":"sh/4vehwb6p","slide":4,"name":"band-zero","text":"0.1 Hz","textPreview":"0.1 Hz","textChars":6,"textLines":1,"bbox":[100,346,80,24]}
+{"kind":"textbox","id":"sh/pwnipg7a","slide":4,"name":"band-five","text":"5 kHz","textPreview":"5 kHz","textChars":5,"textLines":1,"bbox":[235,346,70,24]}
+{"kind":"textbox","id":"sh/2twzuloz","slide":4,"name":"band-fs","text":"fs = 800 kS/s","textPreview":"fs = 800 kS/s","textChars":13,"textLines":1,"bbox":[468,289,170,28]}
+{"kind":"textbox","id":"sh/3u50nqp4","slide":4,"name":"band-margin","text":"fs ≫ 2BWEEG","textPreview":"fs ≫ 2BWEEG","textChars":11,"textLines":1,"bbox":[468,322,170,28]}
+{"kind":"shape","id":"sh/ori18f69","slide":4,"name":"formula-surface","bbox":[612,154,296,278]}
+{"kind":"textbox","id":"sh/9sri1k7e","slide":4,"name":"formula-head","text":"Performance targets","textPreview":"Performance targets","textChars":19,"textLines":1,"bbox":[632,176,250,28]}
+{"kind":"textbox","id":"sh/xw3q5gbm","slide":4,"name":"enob-formula","text":"ENOB = (SNDR − 1.76) / 6.02","textPreview":"ENOB = (SNDR − 1.76) / 6.02","textChars":27,"textLines":1,"bbox":[632,224,258,52]}
+{"kind":"textbox","id":"sh/wvu9wbu1","slide":4,"name":"enob-calc","text":"= (65.5 − 1.76) / 6.02\n≈ 10.5 bit","textPreview":"= (65.5 − 1.76) / 6.02 | ≈ 10.5 bit","textChars":33,"textLines":2,"bbox":[632,280,250,62]}
+{"kind":"textbox","id":"sh/bal836tg","slide":4,"name":"fom-formula","text":"FOMW = P / (fs × 2^ENOB)","textPreview":"FOMW = P / (fs × 2^ENOB)","textChars":24,"textLines":1,"bbox":[632,344,258,40]}
+{"kind":"textbox","id":"sh/a9cru1cv","slide":4,"name":"fom-calc","text":"= 100 µW / (800 kS/s × 2^10.5)\n= 86.3 fJ/conv-step","textPreview":"= 100 µW / (800 kS/s × 2^10.5) | = 86.3 fJ/conv-step","textChars":50,"textLines":2,"bbox":[632,384,258,44]}
+{"kind":"shape","id":"sh/98jq1gba","slide":4,"name":"power-rule","bbox":[82,468,826,0]}
+{"kind":"textbox","id":"sh/o7a9sbu5","slide":4,"name":"power-label","text":"Power target","textPreview":"Power target","textChars":12,"textLines":1,"bbox":[82,492,170,28]}
+{"kind":"textbox","id":"sh/n618z6dk","slide":4,"name":"power-value","text":"100 µW @ 800 kS/s","textPreview":"100 µW @ 800 kS/s","textChars":17,"textLines":1,"bbox":[252,488,280,32]}
+{"kind":"textbox","id":"sh/m5srq1cz","slide":4,"name":"power-rationale","text":"Low-power target benchmarked against the supplied SAR comparison set","textPreview":"Low-power target benchmarked against the supplied SAR comparison set","textChars":68,"textLines":1,"bbox":[82,535,700,28]}
+{"kind":"textbox","id":"sh/14jqxwve","slide":4,"name":"tone-note","text":"SNDR test tone: fin = 550 Hz","textPreview":"SNDR test tone: fin = 550 Hz","textChars":28,"textLines":1,"bbox":[82,577,360,26]}
+{"kind":"image","id":"im/el0z2t03","slide":4,"name":"","alt":"LAT Semiconductor logo","bbox":[870,681,28,28]}
+{"kind":"notes","id":"nt/44pbeu","slide":4,"text":"Design rationale: EEG band is approximately 0.1 Hz–1 kHz for this plan. ENOB equation uses the standard 6.02 coefficient. FOM uses fs, not the 550 Hz test tone. Power target is benchmarked against the user-provided SAR reference table."}

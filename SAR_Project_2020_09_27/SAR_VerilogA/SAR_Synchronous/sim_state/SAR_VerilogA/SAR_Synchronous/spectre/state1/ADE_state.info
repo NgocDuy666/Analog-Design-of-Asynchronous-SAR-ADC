@@ -1,0 +1,3 @@
+projectDir = '"~/simulation"
+designInfo = '("SAR_VerilogA" "SAR_Synchronous" "schematic" "spectre")
+descriptionText = "None"

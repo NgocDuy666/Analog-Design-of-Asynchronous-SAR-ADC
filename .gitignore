@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Temporary PowerPoint / preview files
+*_preview_tmp.pdf
+* \[Repaired\].pptx
+~$*.pptx

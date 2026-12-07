@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      muhammad
+HostName                       localhost
+ProcessIdentifier              14301
+ProcessCreationTime_UTC        1585517493
+ProcessCreationTime_Readable   Sun Mar 29 14:31:33 2020 PDT
+AppIdentifier                  OA File System Design Manager
+OSType                         unix
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         /home/muhammad/TN65CMSP018K3/SAR_Comparator/Comparator/symbol/symbol.oa.cdslck
+TimeEditLocked                 Sat Apr 11 21:24:56 2020 PDT

@@ -1,0 +1,3 @@
+projectDir = '"~/simulation"
+designInfo = '("SAR_Comparator" "tb_Preamp" "schematic" "spectre")
+descriptionText = "None"

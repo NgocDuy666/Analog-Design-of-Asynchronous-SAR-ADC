@@ -1,0 +1,13 @@
+EVcdFile ""
+EVcdInfoFile ""
+VcdFile ""
+VcdInfoFile ""
+VectorFile nil
+allDefinitionFiles ((t "/home/012432069@SJSUAD.SJSU.EDU/st45/saveop.scs"))
+allIncludedPaths nil
+allStimulusFiles nil
+allVectorFiles nil
+definitionFiles ("/home/012432069@SJSUAD.SJSU.EDU/st45/saveop.scs")
+hlcheck "off"
+includePath ""
+stimulusFile nil

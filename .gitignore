@@ -10,3 +10,8 @@ __pycache__/
 *_preview_tmp.pdf
 * \[Repaired\].pptx
 ~$*.pptx
+
+# Build / validation caches
+.codex-build/
+.codex-finalizer/
+node_modules/

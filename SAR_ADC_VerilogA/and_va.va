@@ -1,0 +1,27 @@
+`include "constants.vams"
+`include "disciplines.vams"
+
+module and_va(a, b, y);
+    input a, b;
+    output y;
+    electrical a, b, y;
+
+    parameter real vlogic_high = 1.0;
+    parameter real vlogic_low  = 0.0;
+    parameter real vtrans      = 0.5;
+    parameter real td = 10p from [0:inf);
+    parameter real tt = 50p from (0:inf);
+
+    integer a_hi, b_hi;
+    real y_val;
+
+    analog begin
+        // Request a time point at either edge of each input.
+        @(cross(V(a) - vtrans, 0) or cross(V(b) - vtrans, 0)) ;
+
+        a_hi = (V(a) > vtrans);
+        b_hi = (V(b) > vtrans);
+        y_val = (a_hi && b_hi) ? vlogic_high : vlogic_low;
+        V(y) <+ transition(y_val, td, tt, tt);
+    end
+endmodule

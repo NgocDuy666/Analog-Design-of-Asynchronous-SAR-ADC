@@ -1,0 +1,73 @@
+`include "constants.vams"
+`include "disciplines.vams"
+
+module dff_va(d, clk, set, clear, q, qbar);
+
+    input d, clk, set, clear;
+    output q, qbar;
+
+    electrical d, clk, set, clear, q, qbar;
+
+    // Logic voltage levels
+    parameter real vlogic_high = 1.0;
+    parameter real vlogic_low  = 0.0;
+    parameter real vtrans      = 0.5;
+
+    // Timing parameters
+    parameter real td = 10p;
+    parameter real tt = 50p;
+
+    // Internal variables
+    real q_val, qbar_val;
+    integer set_state, clear_state, d_state;
+
+    analog begin
+
+        // Initialization
+        @(initial_step) begin
+            q_val    = vlogic_low;
+            qbar_val = vlogic_high;
+        end
+
+        // Logic state evaluation
+        set_state   = (V(set) > vtrans) ? 1 : 0;
+        clear_state = (V(clear) > vtrans) ? 1 : 0;
+        d_state     = (V(d) > vtrans) ? 1 : 0;
+
+        // Asynchronous SET
+        @(cross(V(set) - vtrans, +1)) begin
+            q_val    = vlogic_high;
+            qbar_val = vlogic_low;
+        end
+
+        // Asynchronous CLEAR
+        @(cross(V(clear) - vtrans, +1)) begin
+            q_val    = vlogic_low;
+            qbar_val = vlogic_high;
+        end
+
+        // Positive-edge triggered DFF
+        @(cross(V(clk) - vtrans, +1)) begin
+
+            if ((set_state == 0) &&
+                (clear_state == 0)) begin
+
+                if (d_state == 1) begin
+                    q_val    = vlogic_high;
+                    qbar_val = vlogic_low;
+                end
+                else begin
+                    q_val    = vlogic_low;
+                    qbar_val = vlogic_high;
+                end
+
+            end
+        end
+
+        // Analog outputs
+        V(q) <+ transition(q_val, td, tt);
+        V(qbar) <+ transition(qbar_val, td, tt);
+
+    end
+
+endmodule

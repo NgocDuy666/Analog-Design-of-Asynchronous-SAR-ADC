@@ -1,27 +1,46 @@
-`include "constants.vams"
 `include "disciplines.vams"
 
-module and_va(a, b, y);
-    input a, b;
-    output y;
-    electrical a, b, y;
+module and_gate2(in1, in2, out);
 
-    parameter real vlogic_high = 1.0;
-    parameter real vlogic_low  = 0.0;
-    parameter real vtrans      = 0.5;
-    parameter real td = 10p from [0:inf);
-    parameter real tt = 50p from (0:inf);
+    input in1, in2;
+    output out;
 
-    integer a_hi, b_hi;
-    real y_val;
+    electrical in1, in2, out;
+
+    // Voltage levels
+    parameter real vlow  = 0.0;
+    parameter real vhigh = 1.0;
+    parameter real vth   = 0.5;
+
+    // Input smoothing
+    parameter real delta = 0.05;
+
+    // Output smoothing (RC model)
+    parameter real rout = 500.0;
+    parameter real cout = 50f;
+
+    real s1, s2;
+    real and_logic;
+    real vtarget;
 
     analog begin
-        // Request a time point at either edge of each input.
-        @(cross(V(a) - vtrans, 0) or cross(V(b) - vtrans, 0)) ;
 
-        a_hi = (V(a) > vtrans);
-        b_hi = (V(b) > vtrans);
-        y_val = (a_hi && b_hi) ? vlogic_high : vlogic_low;
-        V(y) <+ transition(y_val, td, tt, tt);
+        // 1. Smooth analog-to-logic conversion
+        s1 = tanh((V(in1) - vth) / delta);
+        s2 = tanh((V(in2) - vth) / delta);
+
+        // 2. AND: output HIGH only when both inputs are HIGH.
+        and_logic = 0.25 * (1.0 + s1) * (1.0 + s2);
+
+        // 3. Target output voltage
+        vtarget = vlow + (vhigh - vlow) * and_logic;
+
+        // 4. Resistive output driver
+        I(out) <+ (V(out) - vtarget) / rout;
+
+        // 5. Capacitive smoothing
+        I(out) <+ cout * ddt(V(out));
+
     end
+
 endmodule

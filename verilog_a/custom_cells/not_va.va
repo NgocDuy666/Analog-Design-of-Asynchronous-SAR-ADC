@@ -1,26 +1,41 @@
-`include "constants.vams"
 `include "disciplines.vams"
 
-module not_va(a, y);
-    input a;
-    output y;
-    electrical a, y;
+module not_gate (in, out);
 
-    parameter real vlogic_high = 1.0;
-    parameter real vlogic_low  = 0.0;
-    parameter real vtrans      = 0.5;
-    parameter real td = 10p from [0:inf);
-    parameter real tt = 50p from (0:inf);
+    input in;
+    output out;
+    electrical in, out;
 
-    integer a_hi;
-    real y_val;
+    // Parameters for threshold and voltage limits
+    parameter real vlow  = 0.0;
+    parameter real vhigh = 1.0;
+    parameter real vth   = 0.5;
+    parameter real delta = 0.05;
+
+    // Output smoothing time constant
+    parameter real tau = 0.455n;
+
+    real s1, snot, vtarget;
 
     analog begin
-        // Request a time point at either edge of each input.
-        @(cross(V(a) - vtrans, 0)) ;
 
-        a_hi = (V(a) > vtrans);
-        y_val = (!a_hi) ? vlogic_high : vlogic_low;
-        V(y) <+ transition(y_val, td, tt, tt);
+        // 1. Map analog input to pseudo-logic (-1 to +1)
+        s1 = tanh((V(in) - vth) / delta);
+
+        // 2. Smooth NOT operation
+        snot = -s1;
+
+        // 3. Map logic level to output voltage
+        vtarget = vlow + (vhigh - vlow)
+                        * 0.5 * (snot + 1.0);
+
+        // 4. Smooth output with first-order filter
+        V(out) <+ laplace_nd(
+            vtarget,
+            {1.0},
+            {1.0, tau}
+        );
+
     end
+
 endmodule

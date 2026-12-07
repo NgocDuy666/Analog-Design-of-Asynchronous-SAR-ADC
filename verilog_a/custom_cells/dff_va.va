@@ -1,7 +1,7 @@
 `include "constants.vams"
 `include "disciplines.vams"
 
-module dff_va(d, clk, set, clear, q, qbar);
+module DFF(d, clk, set, clear, q, qbar);
 
     input d, clk, set, clear;
     output q, qbar;

@@ -15,9 +15,8 @@ module nor_gate(in1, in2, out);
     // Input smoothing
     parameter real delta = 0.05;
 
-    // Output smoothing (RC model)
-    parameter real rout = 500.0;
-    parameter real cout = 50f;
+    // Output smoothing time constant
+    parameter real tau = 20p;
 
     real s1, s2;
     real nor_logic;
@@ -35,11 +34,12 @@ module nor_gate(in1, in2, out);
         // 3. Target output voltage
         vtarget = vlow + (vhigh - vlow) * nor_logic;
 
-        // 4. Resistive output driver
-        I(out) <+ (V(out) - vtarget) / rout;
-
-        // 5. Capacitive smoothing
-        I(out) <+ cout * ddt(V(out));
+        // 4. Smooth output with first-order filter
+        V(out) <+ laplace_nd(
+            vtarget,
+            {1.0},
+            {1.0, tau}
+        );
 
     end
 

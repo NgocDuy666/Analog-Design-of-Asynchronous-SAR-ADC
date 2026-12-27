@@ -13,7 +13,7 @@ module not_gate (in, out);
     parameter real delta = 0.05;
 
     // Output smoothing time constant
-    parameter real tau = 0.455n;
+    parameter real tau = 15p;
 
     real s1, snot, vtarget;
 
